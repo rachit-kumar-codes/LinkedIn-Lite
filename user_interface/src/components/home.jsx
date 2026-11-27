@@ -4,6 +4,7 @@ import "../web.css";
 import company from "../assets/lin1.png";
 import plus from "../assets/plus.png";
 import send from "../assets/send.png";
+import konnektimg from "../assets/konnekt.svg";
 import Bin from "../assets/bin.png";
 import Loader from "./loader";
 import { useNavigate } from "react-router-dom";
@@ -186,26 +187,8 @@ function Home() {
       <nav className="navbar1 flex">
         <article className="nav-article">
           <a href="/home" className="imagesection">
-            <img src={company} className="nav-img" alt="/" />
-            <label
-              style={{
-                color: "white",
-                fontSize: "large",
-                fontWeight: "600",
-                fontFamily: "Arial",
-              }}
-            >
-              <strong>LinkedIn</strong> lite
-            </label>
+            <img className="logoname" src={konnektimg} alt="konnekt" />
           </a>
-          <button
-            className="btn2"
-            onClick={() => {
-              navigate("/");
-            }}
-          >
-            Sign up
-          </button>
         </article>
         <section className="links">
           <ul className="nav-ul flex">
@@ -269,14 +252,16 @@ function Home() {
           />
           <button className="searchBtn">search</button>
         </div>
-
+        <div className="companyLogo">
+          <img src={konnektimg} alt="konnektlogo" />
+        </div>
         <form className="listForm flex container1" onSubmit={submitForm}>
           <section className="homePost">
             <input
               className="homePostt"
               type="text"
               name="text"
-              placeholder="What's in your Mind . . ."
+              placeholder="What's in your Mind ..?"
               autoComplete="off"
               value={text}
               onChange={(e) => {
@@ -301,7 +286,7 @@ function Home() {
           </section>
 
           <button type="submit" className="btn">
-            POST
+            Upload
           </button>
           <br />
         </form>
@@ -422,7 +407,7 @@ function Home() {
       <footer className="footer">
         <div className="footer-container">
           <div className="footer-logo">
-            <h3>LinkedIn Lite</h3>
+            <img className="footerlogo" src={konnektimg} alt="konnektlogo" />
             <p>a clone to understand the working of LinkedIn</p>
           </div>
 

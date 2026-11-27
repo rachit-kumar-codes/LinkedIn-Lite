@@ -64,6 +64,7 @@ a {
   flex-wrap: wrap;
   background: none;
   border: none;
+  color: rgba(245, 245, 245, 0.922);
   cursor: pointer;
 }
 
@@ -74,7 +75,7 @@ a {
   flex-wrap: wrap;
   min-height: 50px;
   width: 180px;
-  background-color: rgb(240, 192, 47);
+  background-color: rgba(9, 9, 9, 0.911);
   border-radius: 4px;
   cursor: pointer;
 }
@@ -102,6 +103,10 @@ a {
   font-size: x-small;
 }
 /* header */
+
+.logoname {
+  filter: drop-shadow(1px 2px 0.4px rgb(15, 15, 15));
+}
 
 .navbar1 {
   height: 80px;
@@ -163,9 +168,10 @@ li {
 }
 
 .searchSection {
-  margin-top: 80px;
+  top: 80px;
+  min-height: 60px;
   height: fit-content;
-  background-color: rgba(205, 205, 205, 0.541);
+  background-color: rgba(205, 205, 205, 0.267);
   padding: 5px;
   left: 0;
   width: 100vw;
@@ -219,48 +225,35 @@ li {
   font-weight: 600;
 }
 
-.backBtn {
+.companyLogo {
   position: relative;
-  top: 200px;
-  height: 40px;
-  width: 200px;
+  min-height: 250px;
+  height: auto;
+  width: 100%;
   display: flex;
-  align-items: center;
+  align-items: last baseline;
   justify-content: center;
-  gap: 10px;
-  border-radius: 5px;
-  margin-inline: auto;
-  background: none;
-  border: 1px solid rgb(255, 255, 255);
-  font-size: large;
-  font-family: Arial, Helvetica, sans-serif;
 }
 
-.backBtn1 {
-  height: 30px;
-  width: 30px;
-}
-
-.backBtn:hover {
-  outline: 1px solid rgba(65, 65, 65, 0.781);
+.companyLogo img {
+  filter: invert(110%);
 }
 
 .listForm {
-  margin-top: 250px;
+  margin-top: 20px;
   padding: 20px;
-  height: 240px;
+  min-height: 240px;
   width: 900px;
   border-radius: 8px;
   justify-content: space-between;
   flex-direction: column;
-  box-shadow: 0 0 4px rgba(70, 70, 70, 0.683);
+  box-shadow: 0 0 8px rgba(53, 53, 53, 0.886);
 }
 
 .homePost {
   height: 150px;
   width: inherit;
   display: flex;
-  /* border: 4px solid rgba(57, 57, 57, 0.785); */
 }
 
 .homePostt {
@@ -352,30 +345,6 @@ li {
 
 .btn:hover {
   background-color: var(--accent-color1);
-}
-
-.btn2 {
-  height: 50px;
-  width: 100px;
-  border-radius: 5px;
-  background-color: var(--accent-color);
-  color: white;
-  padding: 10px;
-  border: 2px solid white;
-  font-size: medium;
-  font-family: Arial, Helvetica, sans-serif;
-  font-weight: 600;
-  transition: box-shadow 0.3s ease;
-}
-
-.btn2:hover {
-  box-shadow: 0 0 5px white;
-  opacity: 0.8;
-  cursor: pointer;
-}
-
-.btn2:active {
-  box-shadow: 0 0 5px white;
 }
 
 .answersMain {
@@ -881,10 +850,14 @@ li {
 
 .footer {
   width: 100%;
-  background-color: #111827;
+  background-color: #010101;
   color: white;
   margin-top: 40px;
   padding: 20px 0;
+}
+
+.footerlogo {
+  filter: brightness(1.6);
 }
 
 .footer-container {
@@ -992,6 +965,8 @@ li {
 
   .nav-article {
     align-items: center;
+    gap: 20px;
+    justify-content: space-between;
   }
 
   .signup {
@@ -1052,8 +1027,8 @@ li {
     flex-direction: row;
   }
   .listForm {
-    margin-top: 50px;
-    min-height: 15rem;
+    margin-top: 20px;
+    height: 3rem;
     width: 90%;
     max-width: 100%;
     gap: 4px;
@@ -1159,9 +1134,13 @@ li {
   }
 
   .searchSection {
-    margin-top: 0;
+    top: 0;
     width: 100vw;
     position: relative;
+  }
+
+  .companyLogo {
+    min-height: 100px;
   }
 
   #searchBar {
