@@ -239,33 +239,48 @@ li {
   filter: invert(110%);
 }
 
-.listForm {
+.postBg {
   margin-top: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bgcoverimg {
+  position: absolute;
+  width: 100%;
+  min-height: 400px;
+  filter: brightness(1.7);
+}
+
+.listForm {
   padding: 20px;
-  min-height: 240px;
+  height: 280px;
   width: 900px;
+  position: relative;
   border-radius: 8px;
+  gap: 30px;
   justify-content: space-between;
   flex-direction: column;
-  box-shadow: 0 0 8px rgba(53, 53, 53, 0.886);
+  backdrop-filter: blur(1.6px);
 }
 
 .homePost {
   height: 150px;
-  width: inherit;
+  width: 100%;
   display: flex;
+  justify-content: space-evenly;
 }
 
 .homePostt {
-  margin-left: 20px;
   height: 130px;
   width: 680px;
+  border-radius: 5px;
+  border: none;
   text-indent: 10px;
   letter-spacing: 2px;
-  border: none;
   font-size: x-large;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
-  color: rgb(55, 55, 55);
+  color: var(--accent-color1);
   opacity: 0.7;
   white-space: pre-wrap;
   overflow-wrap: break-word;
@@ -273,8 +288,8 @@ li {
 
 .homePostt:focus {
   outline: none;
-  opacity: 1;
-  color: black;
+  opacity: 0.9;
+  color: var(--accent-color);
 }
 
 .imgcontainer {
@@ -285,13 +300,13 @@ li {
   flex-direction: column;
   justify-content: space-evenly;
   align-items: end;
-  border-left: 2px dotted rgba(119, 136, 153, 0.733);
+  border-left: 2px dotted rgba(162, 171, 180, 0.925);
 }
 .file-upload {
   font-size: medium;
   font-weight: 600;
   font-family: Arial, Helvetica, sans-serif;
-  color: gray;
+  color: rgb(216, 216, 216);
   white-space: normal;
   word-break: break-word;
   height: fit-content;
@@ -300,8 +315,7 @@ li {
 .plusimg {
   height: 80px;
   width: 80px;
-  opacity: 0.8;
-  filter: grayscale(50%);
+  opacity: 0.9;
   transition: opacity 0.2s ease-in;
 }
 .plusimg:hover {
@@ -1026,13 +1040,23 @@ li {
     width: fit-content;
     flex-direction: row;
   }
+
+  .postBg {
+    margin-top: 60px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
   .listForm {
-    margin-top: 20px;
-    height: 3rem;
+    height: 20rem;
     width: 90%;
     max-width: 100%;
+    width: fit-content;
     gap: 4px;
-    padding: 0;
+    padding: 10px;
     align-items: center;
     justify-content: space-around;
   }
@@ -1088,20 +1112,27 @@ li {
   .dateFont {
     font-size: xx-small;
   }
+
+  .bgcoverimg {
+    width: 400px;
+  }
+
   .homePost {
     font-size: 1rem;
-    width: 320px;
+    width: 100%;
     height: 400px;
     min-height: 100px;
   }
   .homePostt {
     font-size: small;
-    height: auto;
+    height: 150px;
     font-weight: bold;
-    margin: 0;
-    width: 230px;
+    min-width: 230px;
+    max-width: 300px;
   }
+
   .imgcontainer {
+    width: fit-content;
     padding: 5px;
   }
 

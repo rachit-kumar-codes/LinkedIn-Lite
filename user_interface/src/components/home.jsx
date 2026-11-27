@@ -1,7 +1,7 @@
 import { useState, useEffect, useMemo } from "react";
 import axios from "axios";
 import "../web.css";
-import company from "../assets/lin1.png";
+import backcover from "../assets/bgcover2.jpg";
 import plus from "../assets/plus.png";
 import send from "../assets/send.png";
 import konnektimg from "../assets/konnekt.svg";
@@ -253,43 +253,47 @@ function Home() {
           <button className="searchBtn">search</button>
         </div>
         <div className="companyLogo">
-          <img src={konnektimg} alt="konnektlogo" />
+          <img className="konnektlogo" src={konnektimg} alt="konnektlogo" />
         </div>
-        <form className="listForm flex container1" onSubmit={submitForm}>
-          <section className="homePost">
-            <input
-              className="homePostt"
-              type="text"
-              name="text"
-              placeholder="What's in your Mind ..?"
-              autoComplete="off"
-              value={text}
-              onChange={(e) => {
-                setText(e.target.value);
-              }}
-            />
-            <div className="imgcontainer">
-              <span className="file-upload">
-                {image ? image.name : "Upload pic"}
-              </span>
-              <label htmlFor="fileupload">
-                <img src={plus} alt="plusSign" className="plusimg" />
-              </label>
+        <div className="postBg">
+          <img className="bgcoverimg" src={backcover} alt="bgcover" />
+          <form className="listForm flex container1" onSubmit={submitForm}>
+            <section className="homePost">
               <input
-                id="fileupload"
-                type="file"
-                accept="image/*"
-                style={{ display: "none" }}
-                onChange={handleImage}
+                className="homePostt"
+                type="text"
+                name="text"
+                placeholder="What's in your Mind ..?"
+                autoComplete="off"
+                value={text}
+                onChange={(e) => {
+                  setText(e.target.value);
+                }}
               />
-            </div>
-          </section>
+              <div className="imgcontainer">
+                <span className="file-upload">
+                  {image ? image.name : "Upload pic"}
+                </span>
+                <label htmlFor="fileupload">
+                  <img src={plus} alt="plusSign" className="plusimg" />
+                </label>
+                <input
+                  id="fileupload"
+                  type="file"
+                  accept="image/*"
+                  style={{ display: "none" }}
+                  onChange={handleImage}
+                />
+              </div>
+            </section>
 
-          <button type="submit" className="btn">
-            Upload
-          </button>
-          <br />
-        </form>
+            <button type="submit" className="btn">
+              Upload
+            </button>
+            <br />
+          </form>
+        </div>
+
         <div style={{ marginInline: "auto", marginTop: "20px" }}>
           {" "}
           {loader && <Loader />}
