@@ -40,7 +40,7 @@ USER LOGIN PAGE :
 <img width="1860" height="1022" alt="image" src="https://github.com/user-attachments/assets/af622fe9-76d1-4965-b777-284fdefd95d7" />
 
 USER INTERFACE HOME PAGE :
-<img width="1920" height="4869" alt="image" src="https://github.com/user-attachments/assets/018d2128-33d7-42f5-824b-2ee00b09e905" />
+<img width="1920" height="4900" alt="image" src="https://github.com/user-attachments/assets/09238d49-048c-4f23-b176-2f416bbdd166" />
 
 PROFILE VIEW :
 <img width="1856" height="932" alt="image" src="https://github.com/user-attachments/assets/dd961a85-575e-44b2-9318-d5bf8df5cb48" />
